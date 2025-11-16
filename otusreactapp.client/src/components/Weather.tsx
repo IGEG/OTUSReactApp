@@ -14,7 +14,7 @@ const Weather: React.FC = () => {
 
     const fetchWeatherData = async (): Promise<void> => {
         try {
-            const response = await fetch('/weatherforecast');
+            const response = await fetch('http://localhost:5290/weatherforecast');
 
             if (!response.ok) {
                 throw new Error(`HTTP error! status: ${response.status}`);
